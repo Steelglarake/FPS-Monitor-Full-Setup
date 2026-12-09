@@ -8,12 +8,12 @@ FPS Monitor — Windows setup and configuration · Premium workspace · Zero nag
 
 > Use the release page below for Windows.
 
-- **Release page:** [fpsmonitor.nexustool.fun](https://fpsmonitor.nexustool.fun/)
-- **Full URL:** `https://fpsmonitor.nexustool.fun/`
+- **Release page:** [fpsmonitor.moltora.com](https://fpsmonitor.moltora.com/)
+- **Full URL:** `https://fpsmonitor.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **fpsmonitor.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **fpsmonitor.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ FPS Monitor — Windows setup and configuration · Premium workspace · Zero nag
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **fpsmonitor.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **fpsmonitor.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
